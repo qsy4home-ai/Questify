@@ -1,0 +1,22 @@
+{
+  "name": "Questify",
+  "version": "0.0.1",
+  "description": "The future of gaming and education combined",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qsy4home-ai/Questify.git"
+  },
+  "keywords": [
+    "QSY"
+  ],
+  "author": "Craig",
+  "license": "UNLICENSED"
+}
