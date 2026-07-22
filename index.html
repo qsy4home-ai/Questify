@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Questify Engine Sandbox</title>
+    <style>
+        body { 
+            background: #050505; 
+            margin: 0; 
+            overflow: hidden;
+        }
+    </style>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./src/Packages/three.module.js"
+        }
+      }
+    </script>
+</head>
+<body>
+    <script type="module" src="./src/Game/Scripts/GameApp.js"></script>
+    <!-- Ensure type="module" is present so the browser allows internal relative importing -->
+<script type="module" src="./src/Engine/Terrain/TerrainManager.js"></script>
+</body>
+</html>
